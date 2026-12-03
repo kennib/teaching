@@ -10,7 +10,9 @@ title: Articles
   </div>
 
   <div class="article-grid">
-    {% for article in site.articles %}
+    {% assign sorted_articles = site.articles | sort: 'date' | reverse %}
+
+    {% for article in sorted_articles %}
       <a href="{{ article.url | relative_url }}" class="plan-card">
         <h2>{{ article.title }}</h2>
 	    {{ article.excerpt | strip_html }}
