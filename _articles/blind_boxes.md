@@ -23,6 +23,17 @@ Like a lucky dip, but with better packaging.
 
 ## Blind box templates
 
+<figure>
+    <img src="/assets/images/articles/blind-boxes/blind-box-svg.png" alt="An SVG template of a blind box">
+
+    <figcaption>
+        <a href="/assets/images/articles/blind-boxes/blind-box.svg">
+            You can load this SVG into most cutting software (lasers cutters included).
+        </a>
+    </figcaption>
+</figure>
+
+### For cutting machines
 You can use the templates below on a Cricut or a Brother cutting machine.
 
 <figure>
@@ -47,14 +58,14 @@ You can use the templates below on a Cricut or a Brother cutting machine.
 
 ## Making your own blind box template
 
-You can [make your own box in a variety of ways](./making-boxes) and add a [rip tab](/assets/images/blind-boxes/rip-tab.svg).
+You can [make your own box in a variety of ways](../making-boxes) and add a [rip tab](/assets/images/articles/blind-boxes/rip-tab.svg).
 
 If you want to treat the project like an engineer,
 you can use [FreeCAD](https://www.freecad.org) and [Inkscape](https://inkscape.org/) to customise the template below,
 then save it as an SVG that can be used for your cutting machine.
 
 <figure>
-    <img src="/assets/images/articles/blind-boxes/FreeCAD.png" alt="A template of a blind box created in FreeCAD">
+    <img src="/assets/images/articles/blind-boxes/freeCAD.png" alt="A template of a blind box created in FreeCAD">
 
     <figcaption>
         <a href="/assets/files/box.FCStd" download>
