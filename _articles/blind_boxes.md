@@ -24,7 +24,9 @@ Like a lucky dip, but with better packaging.
 ## Blind box templates
 
 <figure>
-    <img src="/assets/images/articles/blind-boxes/blind-box-svg.png" alt="An SVG template of a blind box">
+    <a href="/assets/images/articles/blind-boxes/blind-box.svg">
+        <img src="/assets/images/articles/blind-boxes/blind-box-svg.png" alt="An SVG template of a blind box">
+    </a>
 
     <figcaption>
         <a href="/assets/images/articles/blind-boxes/blind-box.svg">
@@ -37,7 +39,9 @@ Like a lucky dip, but with better packaging.
 You can use the templates below on a Cricut or a Brother cutting machine.
 
 <figure>
-    <img src="/assets/images/articles/blind-boxes/cricut.png" alt="A template of a blind box for a Cricut cutting machine">
+    <a href="https://design-beta.cricut.com/landing/project-detail/6804dbd77c419150818f9f5c">
+        <img src="/assets/images/articles/blind-boxes/cricut.png" alt="A template of a blind box for a Cricut cutting machine">
+    </a>
 
     <figcaption>
         <a href="https://design-beta.cricut.com/landing/project-detail/6804dbd77c419150818f9f5c">
@@ -47,7 +51,9 @@ You can use the templates below on a Cricut or a Brother cutting machine.
 </figure>
 
 <figure>
-    <img src="/assets/images/articles/blind-boxes/scanNcut.png" alt="A template of a blind box for a Brother ScanNCut cutting machine">
+    <a href="/assets/files/blind-box.cwprj" download>
+        <img src="/assets/images/articles/blind-boxes/scanNcut.png" alt="A template of a blind box for a Brother ScanNCut cutting machine">
+    </a>
 
     <figcaption>
         <a href="/assets/files/blind-box.cwprj" download>
@@ -65,7 +71,9 @@ you can use [FreeCAD](https://www.freecad.org) and [Inkscape](https://inkscape.o
 then save it as an SVG that can be used for your cutting machine.
 
 <figure>
-    <img src="/assets/images/articles/blind-boxes/freeCAD.png" alt="A template of a blind box created in FreeCAD">
+    <a href="/assets/files/box.FCStd" download>
+        <img src="/assets/images/articles/blind-boxes/freeCAD.png" alt="A template of a blind box created in FreeCAD">
+    </a>
 
     <figcaption>
         <a href="/assets/files/box.FCStd" download>
