@@ -24,12 +24,12 @@ Like a lucky dip, but with better packaging.
 ## Blind box templates
 
 <figure>
-    <a href="/assets/images/articles/blind-boxes/blind-box.svg">
+    <a href="/assets/images/articles/blind-boxes/blind-box.svg" download>
         <img src="/assets/images/articles/blind-boxes/blind-box-svg.png" alt="An SVG template of a blind box">
     </a>
 
     <figcaption>
-        <a href="/assets/images/articles/blind-boxes/blind-box.svg">
+        <a href="/assets/images/articles/blind-boxes/blind-box.svg" download>
             You can load this SVG into most cutting software (lasers cutters included).
         </a>
     </figcaption>
