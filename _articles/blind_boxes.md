@@ -23,7 +23,7 @@ Like a lucky dip, but with better packaging.
 
 ## Blind box templates
 
-<figure>
+<figure id="svg">
     <a href="/assets/images/articles/blind-boxes/blind-box.svg" download>
         <img src="/assets/images/articles/blind-boxes/blind-box-svg.png" alt="An SVG template of a blind box">
     </a>
@@ -45,8 +45,10 @@ You can use the templates below on a Cricut or a Brother cutting machine.
 
     <figcaption>
         <a href="https://design-beta.cricut.com/landing/project-detail/6804dbd77c419150818f9f5c">
-            Click to open up the template in Cricut Design Space
+            <s>Click to open up the template in Cricut Design Space</s>
         </a>
+        <p>Unexpectedly, Cricut doesn't allow you to share content you've created yourself.</p>
+        <p>You can download the <a href="#svg">SVG above</a> and load it into Cricut though.</p>
     </figcaption>
 </figure>
 
